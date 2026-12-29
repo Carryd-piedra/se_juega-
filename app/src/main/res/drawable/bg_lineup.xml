@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cancha vertical para la alineación -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="328dp"
+    android:height="420dp"
+    android:viewportWidth="328"
+    android:viewportHeight="420">
+    <path android:pathData="M12,0 H316 A12,12 0 0 1 328,12 V408 A12,12 0 0 1 316,420 H12 A12,12 0 0 1 0,408 V12 A12,12 0 0 1 12,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="0"
+                android:endY="420"
+                android:startColor="#FF2E9A57"
+                android:endColor="#FF0F4D28" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M12,0 H164 V130 H0 V12 A12,12 0 0 1 12,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="20"
+                android:centerY="10"
+                android:gradientRadius="110"
+                android:startColor="#80FFFFFF"
+                android:endColor="#00FFFFFF" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M164,0 H316 A12,12 0 0 1 328,12 V130 H164 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="308"
+                android:centerY="10"
+                android:gradientRadius="110"
+                android:startColor="#80FFFFFF"
+                android:endColor="#00FFFFFF" />
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#0FFFFFFF"
+        android:pathData="M0,0 H328 V52.5 H0 Z M0,105 H328 V157.5 H0 Z M0,210 H328 V262.5 H0 Z M0,315 H328 V367.5 H0 Z" />
+    <path
+        android:pathData="M12,12 H316 V408 H12 Z M12,210 H316 M122,210 A42,42 0 0 1 206,210 A42,42 0 0 1 122,210 Z M82,12 V74 H246 V12 M124,12 V38 H204 V12 M82,408 V346 H246 V408 M124,408 V382 H204 V408"
+        android:strokeWidth="1.5"
+        android:strokeColor="#CCFFFFFF" />
+</vector>

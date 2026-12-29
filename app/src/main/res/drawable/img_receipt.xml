@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Captura de ejemplo: hoja con un visto y líneas de texto -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="110dp"
+    android:viewportWidth="80"
+    android:viewportHeight="110">
+    <path
+        android:fillColor="@color/info_background"
+        android:pathData="M8,0 H72 A8,8 0 0 1 80,8 V102 A8,8 0 0 1 72,110 H8 A8,8 0 0 1 0,102 V8 A8,8 0 0 1 8,0 Z" />
+    <path
+        android:fillColor="@color/green_button"
+        android:pathData="M26,28 A14,14 0 0 1 54,28 A14,14 0 0 1 26,28 Z" />
+    <path
+        android:pathData="M34,28 L38,33 L47,23"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M20,56 H60 M14,72 H66 M14,82 H66 M14,92 H46"
+        android:strokeWidth="4"
+        android:strokeColor="@color/circle_border"
+        android:strokeLineCap="round" />
+</vector>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Botón verde principal -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#33FFFFFF">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="@color/green_dark"
+                android:startColor="@color/green_button" />
+            <corners android:radius="24dp" />
+        </shape>
+    </item>
+</ripple>

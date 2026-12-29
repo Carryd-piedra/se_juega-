@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Miniatura de una cancha -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="52dp"
+    android:height="52dp"
+    android:viewportWidth="52"
+    android:viewportHeight="52">
+    <path
+        android:fillColor="@color/green_button"
+        android:pathData="M8,0 H44 A8,8 0 0 1 52,8 V44 A8,8 0 0 1 44,52 H8 A8,8 0 0 1 0,44 V8 A8,8 0 0 1 8,0 Z" />
+    <path
+        android:pathData="M5,5 H47 V47 H5 Z M26,5 V47 M16,26 A10,10 0 0 1 36,26 A10,10 0 0 1 16,26 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#CCFFFFFF" />
+</vector>

@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">¿Se juega?</string>
+
+    <!-- Bienvenida -->
+    <string name="next">Siguiente</string>
+    <string name="skip">Omitir</string>
+    <string name="start">Empezar</string>
+    <string name="onboarding1_title">Encuentra cancha cerca de ti</string>
+    <string name="onboarding1_text">Mira los horarios libres en mapa o lista, sin llamar a cada cancha.</string>
+    <string name="onboarding1_step">Paso 1 de 3</string>
+    <string name="onboarding2_title">Reserva y confirma con tu adelanto</string>
+    <string name="onboarding2_text">Paga por transferencia bancaria, sube la captura y el dueño la valida.</string>
+    <string name="onboarding2_step">Paso 2 de 3</string>
+    <string name="onboarding3_title">¿Nos falta uno?</string>
+    <string name="onboarding3_text">Publica cuántos jugadores faltan y completa tu equipo con gente cercana.</string>
+    <string name="onboarding3_step">Paso 3 de 3</string>
+
+    <!-- Inicio de sesión -->
+    <string name="login_title">Inicia sesión</string>
+    <string name="login_error">Correo o contraseña incorrectos. Revisa tus datos e inténtalo de nuevo. Tras 5 intentos fallidos tendrás que esperar unos minutos.</string>
+    <string name="email">Correo</string>
+    <string name="email_hint">nombre@correo.com</string>
+    <string name="password">Contraseña</string>
+    <string name="password_hint">••••••••</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="go_register">¿No tienes cuenta? Regístrate</string>
+
+    <!-- Crear cuenta -->
+    <string name="back">Volver</string>
+    <string name="register_title">Crear cuenta</string>
+    <string name="register_role">¿Cómo usarás la app?</string>
+    <string name="role_player">Jugador</string>
+    <string name="role_owner">Dueño de cancha</string>
+    <string name="role_selected">Seleccionado</string>
+    <string name="role_choose">Toca para elegir</string>
+    <string name="name">Nombre</string>
+    <string name="name_hint">Nombre y apellido</string>
+    <string name="phone">Teléfono</string>
+    <string name="phone_hint">999 999 999</string>
+    <string name="phone_note">Tu teléfono solo lo verá el dueño de la cancha que reserves.</string>
+    <string name="password_min">Contraseña (mínimo 8 caracteres)</string>
+    <string name="register">Crear cuenta</string>
+
+    <!-- Permiso de ubicación -->
+    <string name="location_title">Activa tu ubicación para ver canchas cercanas</string>
+    <string name="location_text">Usamos tu ubicación aproximada solo mientras usas la app, para ordenar canchas y partidos por cercanía. No guardamos tu historial ni la compartimos con otros jugadores.</string>
+    <string name="location_note">Después verás el permiso de Android. Si prefieres no darlo, podrás buscar por distrito.</string>
+    <string name="location_allow">Permitir ubicación</string>
+    <string name="location_not_now">Ahora no</string>
+    <string name="location_dialog_title">¿Permitir que ¿Se juega? acceda a la ubicación de este dispositivo?</string>
+    <string name="location_dialog_message">Permiso simulado: no se lee tu ubicación real.</string>
+    <string name="location_dialog_yes">Mientras se usa la app</string>
+    <string name="location_dialog_no">No permitir</string>
+
+    <!-- Buscar por distrito -->
+    <string name="search_title">Buscar por distrito</string>
+    <string name="search_info">No activaste la ubicación. Igual puedes buscar canchas eligiendo tu distrito o escribiendo una dirección.</string>
+    <string name="search_label">Distrito o dirección</string>
+    <string name="search_hint">Escribe un distrito o dirección</string>
+    <string name="search_suggested">Distritos sugeridos</string>
+    <string name="district_selected">%1$s · seleccionado</string>
+    <string name="search_fields">Ver canchas</string>
+    <string name="location_enable">Activar ubicación</string>
+
+    <!-- Inicio con mapa -->
+    <string name="home_search">Buscar por cancha o distrito</string>
+    <string name="home_filters">Filtros</string>
+    <string name="filter_all">Todas</string>
+    <string name="filter_football7">Fútbol 7</string>
+    <string name="filter_today">Hoy 8 p. m.</string>
+    <string name="home_list">Ver lista</string>
+    <string name="home_nearest">Más cercana</string>
+    <string name="home_next_slot">Próximo horario libre</string>
+    <string name="home_slot">Hoy · %1$s</string>
+    <string name="home_price">$ %1$d</string>
+    <string name="home_price_hour">$ %1$d por hora</string>
+    <string name="home_address">%1$s · a %2$s km</string>
+    <string name="home_see_slots">Ver horarios y reservar</string>
+    <string name="home_others">Otras canchas cercanas</string>
+    <string name="home_other_detail">a %1$s km · libre %2$s</string>
+    <string name="home_other_slot">libre %1$s</string>
+
+    <!-- Barra de navegación -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_bookings">Reservas</string>
+    <string name="nav_matches">Falta uno</string>
+    <string name="nav_profile">Perfil</string>
+
+    <!-- Detalle de la cancha -->
+    <string name="detail_photo">Foto 1 de 4</string>
+    <string name="detail_date">Elige la fecha</string>
+    <string name="detail_slots">Horarios</string>
+    <string name="slot_time">%1$d:00 p. m.</string>
+    <string name="slot_chosen">%1$s · elegido</string>
+    <string name="slot_free">Disponible</string>
+    <string name="slot_busy">Ocupado</string>
+    <string name="slot_closed">No disponible</string>
+    <string name="detail_book">Reservar %1$s</string>
+
+    <!-- Confirmar reserva -->
+    <string name="confirm_title">Confirmar reserva</string>
+    <string name="row_field">Cancha</string>
+    <string name="row_date">Fecha</string>
+    <string name="row_hour">Hora</string>
+    <string name="row_total">Precio total</string>
+    <string name="row_advance">Adelanto para confirmar</string>
+    <string name="confirm_hours">%1$d:00 a %2$d:00 p. m.</string>
+    <string name="confirm_how">Cómo pagar el adelanto</string>
+    <string name="confirm_step1">1. Abre la app de tu banco. La transferencia se hace fuera de esta app.</string>
+    <string name="confirm_step2">2. Transfiere $ %1$d a la cuenta 123-4567890 (%2$s).</string>
+    <string name="confirm_step3">3. Toma una captura del pago y súbela en el siguiente paso.</string>
+    <string name="confirm_info">Al continuar, el horario queda a tu nombre como Pendiente de validación hasta que el dueño revise tu comprobante.</string>
+    <string name="confirm_button">Reservar y subir comprobante</string>
+
+    <!-- Subir comprobante -->
+    <string name="upload_title">Subir comprobante</string>
+    <string name="upload_summary">Adelanto de $ %1$d · %2$s · %3$s, %4$s</string>
+    <string name="upload_empty">Aquí verás tu captura antes de enviarla</string>
+    <string name="upload_ready">Captura de ejemplo lista para enviar</string>
+    <string name="upload_camera">Tomar foto</string>
+    <string name="upload_gallery">Galería</string>
+    <string name="upload_formats">Solo imágenes JPG o PNG de hasta 5 MB.</string>
+    <string name="upload_privacy">Privacidad: solo tú y el dueño de %1$s verán esta imagen. Antes de subirla quitamos los datos de ubicación de la foto.</string>
+    <string name="upload_send">Enviar comprobante</string>
+
+    <!-- Estado de la reserva -->
+    <string name="status_title">Estado de la reserva</string>
+    <string name="row_date_hour">Fecha y hora</string>
+    <string name="row_advance_short">Adelanto</string>
+    <string name="status_date_hour">%1$s · %2$s</string>
+    <string name="pending_tag">Pendiente de validación</string>
+    <string name="pending_title">Estamos esperando al dueño</string>
+    <string name="pending_text">Recibimos tu comprobante. El dueño de la cancha lo revisará y te avisaremos con una notificación.</string>
+    <string name="pending_button">Ver mis reservas</string>
+    <string name="confirmed_tag">Confirmada</string>
+    <string name="confirmed_title">¡Reserva confirmada!</string>
+    <string name="confirmed_text">El dueño validó tu adelanto. Te enviaremos un recordatorio 1 hora antes del partido.</string>
+    <string name="confirmed_publish">Publicar «Nos falta uno»</string>
+    <string name="confirmed_split">Dividir pago</string>
+    <string name="rejected_tag">Rechazada</string>
+    <string name="rejected_title">Comprobante rechazado</string>
+    <string name="rejected_text">Tu horario sigue separado. Sube un nuevo comprobante para confirmar la reserva.</string>
+    <string name="rejected_reason">Motivo del dueño: «%1$s».</string>
+    <string name="rejected_upload">Subir otro comprobante</string>
+    <string name="rejected_cancel">Cancelar reserva</string>
+    <string name="owner_dialog_title">Respuesta del dueño</string>
+    <string name="owner_dialog_message">Simulación: elige qué respondería el dueño de la cancha.</string>
+    <string name="owner_dialog_yes">Validar</string>
+    <string name="owner_dialog_no">Rechazar</string>
+    <string name="cancel_dialog_title">¿Cancelar la reserva?</string>
+    <string name="cancel_dialog_message">El horario quedará libre para otros jugadores.</string>
+    <string name="cancel_dialog_yes">Sí, cancelar</string>
+    <string name="cancel_dialog_no">Volver</string>
+
+    <!-- Horario ocupado -->
+    <string name="taken_title">Este horario acaba de ser reservado</string>
+    <string name="taken_text">Otro jugador confirmó las %1$s en %2$s mientras completabas tu reserva. No se registró ningún pago.</string>
+    <string name="taken_note">Si te unes a la lista de espera, te avisaremos apenas se libere.</string>
+    <string name="taken_wait">Unirme a la lista de espera</string>
+    <string name="taken_others">Ver otros horarios</string>
+
+    <!-- Mis reservas -->
+    <string name="bookings_title">Mis reservas</string>
+    <string name="bookings_next">Próximas</string>
+    <string name="bookings_history">Historial</string>
+    <string name="bookings_empty">Aún no tienes reservas aquí.</string>
+    <string name="bookings_detail">Ver detalle</string>
+    <string name="bookings_cancel">Cancelar</string>
+    <string name="booking_when">%1$s · %2$s</string>
+    <string name="booking_advance">%1$s · adelanto $ %2$d</string>
+    <string name="booking_waiting">%1$s · te avisaremos si se libera</string>
+    <string name="booking_saved">%1$s · dato guardado</string>
+    <string name="pending_short">Pendiente</string>
+    <string name="waiting_tag">En lista de espera</string>
+    <string name="played_tag">Jugada</string>
+    <string name="cancelled_tag">Cancelada</string>
+    <string name="offline_info">Sin conexión. Te mostramos tus últimas reservas guardadas; pueden no estar actualizadas.</string>
+    <string name="offline_note">Para reservar, cancelar, subir comprobantes o publicar «Nos falta uno» necesitas conexión a internet.</string>
+    <string name="offline_retry">Reintentar</string>
+    <string name="slots_none">Sin horarios libres</string>
+
+    <!-- Nos falta uno -->
+    <string name="matches_title">Nos falta uno</string>
+    <string name="publish_match">Partido: %1$s · %2$s, %3$s</string>
+    <string name="publish_missing">¿Cuántos jugadores faltan?</string>
+    <string name="publish_less">Quitar un jugador</string>
+    <string name="publish_more">Agregar un jugador</string>
+    <string name="publish_position">Posición</string>
+    <string name="publish_level">Nivel</string>
+    <string name="position_goalkeeper">Arquero</string>
+    <string name="position_defender">Defensa</string>
+    <string name="position_midfielder">Medio</string>
+    <string name="position_forward">Delantero</string>
+    <string name="position_any">Cualquiera</string>
+    <string name="level_casual">Recreativo</string>
+    <string name="level_medium">Intermedio</string>
+    <string name="level_competitive">Competitivo</string>
+    <string name="publish_privacy">Mostraremos la cancha y una distancia aproximada. Nunca tu ubicación exacta ni tu teléfono.</string>
+    <string name="publish_button">Publicar</string>
+    <string name="matches_publish">Publicar mi partido</string>
+    <string name="matches_near">Partidos cerca de ti</string>
+    <string name="matches_note">Ves una distancia aproximada; los otros jugadores tampoco ven tu ubicación exacta.</string>
+    <string name="match_join">Unirme</string>
+    <string name="match_when">%1$s, %2$s</string>
+    <string name="match_when_distance">%1$s, %2$s · a %3$s km aprox.</string>
+    <string name="match_missing_one">Falta %1$d · %2$s · %3$s</string>
+    <string name="match_missing_many">Faltan %1$d · %2$s · %3$s</string>
+    <string name="match_full_detail">%1$s · %2$s</string>
+    <string name="match_spot_one">%1$d cupo</string>
+    <string name="match_spot_many">%1$d cupos</string>
+    <string name="match_full">Completo</string>
+    <string name="match_mine">Tu partido</string>
+    <string name="joined_tag">Te uniste</string>
+    <string name="joined_title">¡Te uniste al partido!</string>
+    <string name="joined_text">Avisamos al organizador. Te enviaremos un recordatorio 1 hora antes.</string>
+    <string name="joined_share">Tu parte del pago</string>
+    <string name="joined_button">Ver partidos cercanos</string>
+
+    <!-- Dividir pago -->
+    <string name="split_title">Dividir pago</string>
+    <string name="split_total">Total $ %1$d · %2$d jugadores</string>
+    <string name="split_each">$ %1$s por jugador</string>
+    <string name="split_share">$ %1$s</string>
+    <string name="split_paid_count">Pagaron %1$d de %2$d · toca un jugador para marcarlo</string>
+    <string name="split_paid">Pagó</string>
+    <string name="split_pending">Pendiente</string>
+
+    <!-- Validaciones de inicio de sesión y registro -->
+    <string name="error_name">Escribe tu nombre</string>
+    <string name="error_email_empty">Escribe tu correo</string>
+    <string name="error_email">Correo no válido</string>
+    <string name="error_phone">El teléfono debe tener 9 dígitos</string>
+    <string name="error_password_empty">Escribe tu contraseña</string>
+    <string name="error_password">Mínimo 8 caracteres</string>
+    <string name="login_locked">Demasiados intentos fallidos. Espera %1$d segundos e inténtalo de nuevo.</string>
+
+    <!-- Agenda del dueño -->
+    <string name="schedule_title">Agenda · Los Olivos</string>
+    <string name="schedule_day">Día</string>
+    <string name="schedule_week">Semana</string>
+    <string name="schedule_alert_one">Tienes 1 comprobante por validar (%1$s).</string>
+    <string name="schedule_alert_many">Tienes %1$d comprobantes por validar.</string>
+    <string name="schedule_to_validate">%1$s · por validar</string>
+    <string name="schedule_rejected">%1$s · debe subir otro comprobante</string>
+    <string name="schedule_free">Libre</string>
+    <string name="schedule_blocked">Bloqueado: mantenimiento</string>
+    <string name="schedule_block">Bloquear un horario</string>
+    <string name="schedule_summary">%1$d confirmadas · %2$d por validar · %3$d libres</string>
+    <string name="block_message">Elige una hora en punto, entre las 6:00 y las 10:00 p. m.</string>
+    <string name="block_yes">Bloquear</string>
+    <string name="block_error">Ese horario no está libre. Elige otro.</string>
+    <string name="unblock_title">¿Desbloquear las %1$s?</string>
+    <string name="unblock_message">Los jugadores podrán reservar este horario.</string>
+    <string name="unblock_yes">Desbloquear</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="dialog_accept">Aceptar</string>
+    <string name="nav_schedule">Agenda</string>
+    <string name="nav_validate">Validar</string>
+    <string name="home_no_slots">Sin horarios libres hoy</string>
+
+    <!-- Validar comprobante -->
+    <string name="validate_title">Validar comprobante</string>
+    <string name="row_player">Jugador</string>
+    <string name="row_schedule">Horario</string>
+    <string name="row_expected">Adelanto esperado</string>
+    <string name="validate_receipt">Captura del pago · toca para ampliar</string>
+    <string name="validate_reason">Motivo (obligatorio si rechazas)</string>
+    <string name="validate_reason_hint">Ej.: el monto no coincide</string>
+    <string name="validate_yes">Validar adelanto</string>
+    <string name="validate_no">Rechazar comprobante</string>
+    <string name="error_reason">Escribe el motivo del rechazo</string>
+    <string name="receipt_close">Cerrar</string>
+
+    <!-- Perfil -->
+    <string name="profile_title">Perfil y ajustes</string>
+    <string name="profile_data">Datos personales</string>
+    <string name="profile_edit">Editar datos</string>
+    <string name="profile_notifications">Notificaciones</string>
+    <string name="notification_booking">Confirmación de reserva</string>
+    <string name="notification_reminder">Recordatorio 1 hora antes</string>
+    <string name="notification_waiting">Lista de espera</string>
+    <string name="notification_matches">Nos falta uno</string>
+    <string name="notification_on">Activada</string>
+    <string name="notification_off">Desactivada</string>
+    <string name="profile_logout">Cerrar sesión</string>
+    <string name="profile_delete">Eliminar cuenta</string>
+    <string name="profile_delete_note">Eliminar la cuenta borra tus datos y comprobantes. Te pediremos tu contraseña.</string>
+    <string name="profile_save">Guardar</string>
+    <string name="logout_title">¿Cerrar sesión?</string>
+    <string name="logout_message">Tendrás que iniciar sesión de nuevo para ver tus reservas.</string>
+    <string name="delete_title">¿Eliminar tu cuenta?</string>
+    <string name="delete_message">Se borrarán tus datos, reservas y comprobantes. Escribe tu contraseña para confirmar.</string>
+    <string name="error_password_wrong">Contraseña incorrecta</string>
+    <string name="error_email_used">Ese correo ya tiene una cuenta</string>
+
+    <!-- Alineación -->
+    <string name="lineup_title">Alineación</string>
+    <string name="lineup_see">Ver alineación</string>
+    <string name="lineup_when">%1$s · %2$s · %3$s</string>
+    <string name="lineup_count">%1$d de %2$d jugadores confirmados</string>
+    <string name="lineup_missing">Faltan %1$d</string>
+    <string name="lineup_missing_one">Falta %1$d</string>
+    <string name="lineup_complete">Equipo completo</string>
+    <string name="lineup_free">Libre</string>
+    <string name="lineup_you">%1$s (tú)</string>
+    <string name="lineup_find">Encontrar jugadores</string>
+    <string name="split_organizer">%1$s (tú, organizador)</string>
+
+    <!-- Encontrar jugadores -->
+    <string name="players_requests">Solicitudes (%1$d)</string>
+    <string name="players_free">Jugadores libres</string>
+    <string name="player_distance">%1$s · a %2$d km aprox.</string>
+    <string name="player_fits">Encaja</string>
+    <string name="player_covered">Cubierto</string>
+    <string name="player_accept">Aceptar</string>
+    <string name="player_accept_anyway">Aceptar igual</string>
+    <string name="player_reject">Rechazar</string>
+    <string name="player_invite">Invitar</string>
+    <string name="player_invited">Invitado</string>
+    <string name="players_empty">No hay jugadores por aquí.</string>
+    <string name="players_privacy">Solo ves nombre, posición y distancia aproximada. El teléfono no se muestra.</string>
+</resources>

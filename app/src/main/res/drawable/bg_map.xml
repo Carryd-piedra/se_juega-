@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mapa dibujado: fondo, parques y calles -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="380dp"
+    android:viewportWidth="360"
+    android:viewportHeight="380">
+
+    <path android:pathData="M0,0 H360 V380 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="0"
+                android:endY="380"
+                android:startColor="#FFEEF4F0"
+                android:endColor="#FFDBE5DF" />
+        </aapt:attr>
+    </path>
+
+    <!-- Parques -->
+    <path
+        android:fillColor="#FFCDE8D5"
+        android:pathData="M-40,234 A80,54 0 0 1 120,234 A80,54 0 0 1 -40,234 Z M243,100 A70,60 0 0 1 383,100 A70,60 0 0 1 243,100 Z" />
+
+    <!-- Calles anchas -->
+    <path
+        android:pathData="M95,0 V380 M240,0 V380 M0,173 H360 M0,294 H360"
+        android:strokeWidth="10"
+        android:strokeColor="#FFFFFFFF" />
+
+    <!-- Calles angostas -->
+    <path
+        android:pathData="M165,0 V380 M310,0 V380 M0,67 L360,125 M0,365 L360,220"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFFFF" />
+</vector>

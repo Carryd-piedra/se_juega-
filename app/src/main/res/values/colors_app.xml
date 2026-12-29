@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_primary">#1B6B3A</color>
+    <color name="green_button">#22864A</color>
+    <color name="green_dark">#145A30</color>
+    <color name="green_deep">#0F4D28</color>
+    <color name="green_light">#DDF2E3</color>
+    <color name="circle_fill">#2F5A40</color>
+    <color name="circle_border">#839E8D</color>
+    <color name="screen_background">#F6F8F6</color>
+    <color name="field_border">#C5CEC8</color>
+    <color name="text_primary">#1B1F1D</color>
+    <color name="text_secondary">#4A5550</color>
+    <color name="error_background">#FDE7E5</color>
+    <color name="green_night">#0B2E1A</color>
+    <color name="info_background">#E3ECFB</color>
+    <color name="info_icon">#0B3D91</color>
+    <color name="warning_background">#FFF1D6</color>
+    <color name="warning_text">#7A4F00</color>
+    <color name="tag_background">#E7EBE8</color>
+    <color name="error_text">#B3261E</color>
+</resources>

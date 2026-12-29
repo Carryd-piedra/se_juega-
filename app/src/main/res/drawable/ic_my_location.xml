@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Punto azul de "estás aquí" con su halo -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="74dp"
+    android:height="74dp"
+    android:viewportWidth="74"
+    android:viewportHeight="74">
+    <path
+        android:fillColor="#401A73E8"
+        android:pathData="M1,37 A36,36 0 0 1 73,37 A36,36 0 0 1 1,37 Z" />
+    <path
+        android:fillColor="#FF1A73E8"
+        android:pathData="M29.5,37 A7.5,7.5 0 0 1 44.5,37 A7.5,7.5 0 0 1 29.5,37 Z"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFFFF" />
+</vector>
